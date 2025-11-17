@@ -1,0 +1,260 @@
+{
+  "departments": [
+    {
+      "id": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "name": "Software Engineering",
+      "meta": {
+        "head": "Dr. Imran"
+      },
+      "createdAt": "2025-11-16T13:52:39.235Z",
+      "deleted": true,
+      "deletedAt": "2025-11-17T05:59:29.530Z",
+      "updatedAt": "2025-11-17T05:59:29.532Z"
+    },
+    {
+      "id": "e900dc98-a797-4f5f-b22c-11e71ede8717",
+      "name": "Computer Science",
+      "meta": {
+        "head": "Dr. Ahsan"
+      },
+      "createdAt": "2025-11-16T14:09:35.102Z"
+    },
+    {
+      "id": "6ead1be7-8172-4508-9099-fc328e1c7046",
+      "name": "Electrical Engineering ",
+      "meta": {
+        "hod": "Dr.Hassan"
+      },
+      "createdAt": "2025-11-16T15:03:44.138Z"
+    },
+    {
+      "id": "2feff472-79d4-4652-a2c1-cb3936e64acc",
+      "name": "Mechanical Engineering",
+      "meta": {},
+      "createdAt": "2025-11-16T17:23:51.021Z"
+    },
+    {
+      "id": "3823cd0d-3aac-4f59-8492-367527082368",
+      "name": "FSM",
+      "meta": {
+        "hod": "Dr.Hassan"
+      },
+      "createdAt": "2025-11-16T18:26:29.002Z",
+      "updatedAt": "2025-11-17T05:16:40.747Z"
+    },
+    {
+      "id": "e81f7c88-fd41-437b-b18f-4e11746b1497",
+      "name": "Artificial Intelligence",
+      "meta": {},
+      "createdAt": "2025-11-17T05:34:11.242Z"
+    }
+  ],
+  "classes": [
+    {
+      "id": "c101",
+      "name": "CS101",
+      "departmentId": "e900dc98-a797-4f5f-b22c-11e71ede8717",
+      "meta": {
+        "semester": "Fall 2025"
+      },
+      "createdAt": "2025-11-16T14:20:00.000Z"
+    },
+    {
+      "id": "c102",
+      "name": "CS102",
+      "departmentId": "e900dc98-a797-4f5f-b22c-11e71ede8717",
+      "meta": {
+        "semester": "Fall 2025"
+      },
+      "createdAt": "2025-11-16T14:21:00.000Z"
+    },
+    {
+      "id": "se101",
+      "name": "SE101",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "meta": {
+        "semester": "Fall 2025"
+      },
+      "createdAt": "2025-11-16T14:22:00.000Z"
+    },
+    {
+      "id": "a132c7f9-e933-441a-ba75-5e4c02842a25",
+      "name": "SE_7A",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "meta": {},
+      "createdAt": "2025-11-16T15:05:10.180Z"
+    },
+    {
+      "id": "57819a3d-97e6-4cff-8906-37ca5f0e0733",
+      "name": "SE_7A",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "meta": {},
+      "createdAt": "2025-11-16T15:08:37.283Z"
+    },
+    {
+      "id": "9a2416d3-cf8e-4986-a199-355fee6c68aa",
+      "name": "SE102",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "meta": {
+        "semester": "Fall 2025"
+      },
+      "createdAt": "2025-11-16T15:10:53.840Z"
+    },
+    {
+      "id": "d7ebb8bd-b657-49f6-a70f-4869640f6c96",
+      "name": "SE102",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "meta": {
+        "semester": "Fall 2025"
+      },
+      "createdAt": "2025-11-16T15:11:59.358Z"
+    },
+    {
+      "id": "ffab6251-9b3c-4d9d-9c2c-6e9db3db47b0",
+      "name": "SE102",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "meta": {
+        "semester": "Fall 2025"
+      },
+      "createdAt": "2025-11-16T15:20:41.825Z"
+    },
+    {
+      "id": "1dbbb055-d182-4b8a-9cd7-c65adf933830",
+      "name": "SE_7A",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "meta": {},
+      "createdAt": "2025-11-16T15:51:26.308Z"
+    },
+    {
+      "id": "7df85ac2-2fa3-4ccd-a787-e6d04c73642d",
+      "name": "SE_7A",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "meta": {
+        "semester": "Fall 2025"
+      },
+      "createdAt": "2025-11-16T15:51:54.361Z"
+    },
+    {
+      "id": "6039c8f4-6a21-4776-be8f-a88f870a6903",
+      "name": "SE_8A",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "meta": {},
+      "createdAt": "2025-11-16T15:52:21.083Z"
+    },
+    {
+      "id": "3f8c6cf9-116b-402f-b3be-1d0f3c1ee57d",
+      "name": "SE_8A",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "meta": {},
+      "createdAt": "2025-11-16T16:01:27.162Z"
+    },
+    {
+      "id": "9b2a810a-fe7d-432b-a657-5fe6cc6ca58e",
+      "name": "SE_8A",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "meta": {},
+      "createdAt": "2025-11-16T16:04:07.434Z"
+    },
+    {
+      "id": "62b07e6c-8921-4fa9-a25b-ed3285e4b279",
+      "name": "SE_3A",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "meta": {},
+      "createdAt": "2025-11-16T16:04:27.327Z"
+    },
+    {
+      "id": "e3668647-a44b-4707-a47b-aff0c07c9a9d",
+      "name": "SE_3A",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "meta": {},
+      "createdAt": "2025-11-16T16:08:50.350Z"
+    },
+    {
+      "id": "e05cdb17-a8ad-452a-86d0-f36ffcdd33bf",
+      "name": "BBA",
+      "departmentId": "3823cd0d-3aac-4f59-8492-367527082368",
+      "meta": {},
+      "createdAt": "2025-11-16T19:02:40.323Z"
+    },
+    {
+      "id": "c5bc58d4-ec15-4c66-aac7-9aa50af989ed",
+      "name": "BBA",
+      "departmentId": "e900dc98-a797-4f5f-b22c-11e71ede8717",
+      "meta": {},
+      "createdAt": "2025-11-16T19:07:08.747Z"
+    }
+  ],
+  "students": [
+    {
+      "id": "s001",
+      "name": "Alice",
+      "rollNo": "CS001",
+      "departmentId": "e900dc98-a797-4f5f-b22c-11e71ede8717",
+      "classId": "c101",
+      "meta": {},
+      "createdAt": "2025-11-16T14:30:00.000Z",
+      "deleted": true,
+      "deletedAt": "2025-11-17T06:06:20.976Z",
+      "updatedAt": "2025-11-17T06:06:20.978Z"
+    },
+    {
+      "id": "s002",
+      "name": "Bob",
+      "rollNo": "CS002",
+      "departmentId": "e900dc98-a797-4f5f-b22c-11e71ede8717",
+      "classId": "c101",
+      "meta": {},
+      "createdAt": "2025-11-16T14:31:00.000Z",
+      "deleted": true,
+      "deletedAt": "2025-11-17T06:22:26.308Z",
+      "updatedAt": "2025-11-17T06:22:26.309Z"
+    },
+    {
+      "id": "s003",
+      "name": "Charlie",
+      "rollNo": "CS003",
+      "departmentId": "e900dc98-a797-4f5f-b22c-11e71ede8717",
+      "classId": "c102",
+      "meta": {},
+      "createdAt": "2025-11-16T14:32:00.000Z"
+    },
+    {
+      "id": "s004",
+      "name": "David",
+      "rollNo": "SE001",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "classId": "se101",
+      "meta": {},
+      "createdAt": "2025-11-16T14:33:00.000Z"
+    },
+    {
+      "id": "c170ce7f-252b-4f17-ad79-5b1bcc8afb50",
+      "name": "Hassan handsome",
+      "rollNo": "22F-3700",
+      "departmentId": "3823cd0d-3aac-4f59-8492-367527082368",
+      "classId": "e05cdb17-a8ad-452a-86d0-f36ffcdd33bf",
+      "meta": {},
+      "createdAt": "2025-11-16T15:53:59.653Z",
+      "updatedAt": "2025-11-17T06:22:15.803Z"
+    },
+    {
+      "id": "8325760a-c3cb-4dbe-9a6d-760107d061d3",
+      "name": "Hassan jutt",
+      "rollNo": "22F-3700",
+      "departmentId": "d52e1f63-d2b2-42e0-bfe1-633fdd223baa",
+      "classId": "se101",
+      "meta": {},
+      "createdAt": "2025-11-16T16:01:58.295Z"
+    },
+    {
+      "id": "54aab683-0b72-40a3-8ec4-ab02ee8c9d8b",
+      "name": "Ibrahim liaqat",
+      "rollNo": "22F-3677",
+      "departmentId": "e900dc98-a797-4f5f-b22c-11e71ede8717",
+      "classId": "c101",
+      "meta": {},
+      "createdAt": "2025-11-16T19:11:27.447Z",
+      "updatedAt": "2025-11-16T19:11:57.254Z"
+    }
+  ]
+}

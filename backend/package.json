@@ -1,0 +1,15 @@
+{
+  "name": "blockchain-as3-backend",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node src/scripts/seed.js",
+    "validate": "node src/scripts/validate_all.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "uuid": "^13.0.0"
+  }
+}

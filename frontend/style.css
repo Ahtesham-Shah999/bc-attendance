@@ -1,0 +1,45 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+/* Topbar */
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; background: #2c3e50; color: white; position: sticky; top: 0; z-index: 1000; }
+.brand { font-size: 1.5rem; font-weight: bold; }
+.mainnav button { background: transparent; border: none; color: white; padding: 8px 12px; cursor: pointer; transition: 0.3s; }
+.mainnav button:hover, .mainnav button.active { background: #34495e; border-radius: 4px; }
+
+/* Container */
+.container { display: flex; flex-direction: column; padding: 20px; }
+.panel { display: none; }
+.panel.active { display: flex; flex-direction: row; gap: 20px; }
+.panel-left { flex: 2; display: flex; flex-direction: column; gap: 20px; }
+.panel-right { flex: 1; }
+
+/* Cards */
+.card { background: #ecf0f1; padding: 15px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+
+/* Rows & Buttons */
+.row { display: flex; gap: 10px; margin-top: 10px; }
+.row button { flex: 1; padding: 8px; border: none; border-radius: 4px; cursor: pointer; background: #3498db; color: white; transition: 0.3s; }
+.row button:hover { background: #2980b9; }
+
+/* Lists */
+.list { list-style: none; margin-top: 10px; max-height: 300px; overflow-y: auto; }
+.list li { padding: 8px; border-bottom: 1px solid #bdc3c7; cursor: pointer; transition: 0.2s; }
+.list li:hover { background: #dfe6e9; }
+.list li.active { background: #3498db; color: white; }
+
+/* Inputs & Selects */
+input, select { width: 100%; padding: 6px 10px; margin-top: 5px; border-radius: 4px; border: 1px solid #bdc3c7; }
+
+/* Summary Cards */
+.summary-row { display: flex; gap: 20px; margin-top: 15px; }
+.summary-card { background: #3498db; color: white; padding: 10px; border-radius: 6px; text-align: center; flex: 1; }
+
+/* Tree */
+.tree { list-style: none; padding-left: 15px; }
+
+/* Chain View */
+.chain-view { background: #1e272e; color: #dcdde1; padding: 10px; border-radius: 6px; overflow-x: auto; max-height: 400px; }
+
+/* Footer */
+.footer { text-align: center; margin-top: 20px; color: #7f8c8d; font-size: 0.9rem; }

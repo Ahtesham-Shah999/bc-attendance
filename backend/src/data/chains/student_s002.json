@@ -1,0 +1,19 @@
+{
+  "ownerType": "student",
+  "ownerId": "s002",
+  "blocks": [
+    {
+      "index": 0,
+      "timestamp": "2025-11-17T06:22:26.312Z",
+      "transactions": {
+        "type": "student_delete",
+        "studentId": "s002",
+        "status": "deleted",
+        "timestamp": "2025-11-17T06:22:26.311Z"
+      },
+      "prev_hash": "0",
+      "nonce": 61186,
+      "hash": "00001df161c8d953d28aea35c98ab47bca74a24e016d134ef45809736fc9fd72"
+    }
+  ]
+}
